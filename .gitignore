@@ -1,0 +1,8 @@
+# Réglages personnels BMad
+_bmad/custom/config.user.toml
+
+# Réglages personnels Claude Code
+.claude/settings.local.json
+
+# Fichier système macOS
+.DS_Store
